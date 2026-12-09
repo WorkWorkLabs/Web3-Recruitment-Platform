@@ -173,6 +173,19 @@ Cryptojobs.com 是连续创业者Carl Runefelt建立的招聘平台，该平台�
 <br>
 
 
+## Dapping
+
+### 链接
+[Dapping](https://dapp.ing/jobs)
+
+### 语言
+英语
+
+### 简介
+Dapping（dapp.ing）是面向加密与 AI 领域建设者的经验证职业图谱。站内汇总加密与 AI 方向的职位、grant、bounty、黑客松、加速器和活动。在建设者的个人主页上，任职经历只有经 Dapping 验证的公司确认后才显示为已验证，黑客松和 grant 结果由主办方签发。对建设者免费。
+
+<br>
+
 ## DeFi Jobs
 ### 链接
 
