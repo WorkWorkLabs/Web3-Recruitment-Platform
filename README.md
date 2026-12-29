@@ -481,6 +481,22 @@ SmartDeer 是面向全球市场、专注于 Web3 项目和人才连接的招聘�
 <br>
 <br>
 
+## TT3Labs
+
+### 链接
+[官网](https://tt3labs.com/) | [Web3 远程岗位](https://tt3labs.com/remote/web3-remote-jobs) | [TG 岗位频道](https://t.me/tt3labs_job)
+
+### 语言
+中文 英语
+
+### 简介
+
+TT3Labs 是一家致力于提升远程招聘匹配效率的 AI 实验室，网站提供中文和英文版本，岗位以远程为主，主要来自 AI、Web3、FinTech 等科技公司。
+
+求职者可以免费浏览和投递，上传简历后用「AI 测岗」看自己和岗位的匹配程度；招聘方可以免费发布岗位，粘贴岗位描述即可由 AI 自动填好。
+
+<br>
+
 ## Solana Job
 
 ### 链接
