@@ -275,6 +275,20 @@ Froesight是一家聚焦Crypto 及Web3 等前沿领域的中文内容平台，�
 
 <br>
 
+## HiHangjia（行家集）
+
+### 链接
+[Web3 招聘岗位](https://hihangjia.com/opportunities/web3?lang=zh-CN)
+
+### 语言
+中文、英语
+
+### 简介
+
+提供 Web3 开发、运营、市场和合规等岗位，可免登录查看薪资、工作地点和办公方式。浏览译文时可切回招聘原文，核对远程工作的地区限制和语言要求。求职者在站内投递需登录，投递免费。
+
+<br>
+
 ## JustRemote
 
 ### 链接
